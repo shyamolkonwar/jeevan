@@ -1,0 +1,46 @@
+[
+  {
+    "label": "possible cardiac danger signs",
+    "severity": "high",
+    "reason": "Chest pain with sweating or breathing difficulty may reflect a time-critical cardiac or respiratory problem.",
+    "priority": "emergency",
+    "keywords": ["chest pain", "sweating"],
+    "note": "Chest pain with sweating is treated as a time-critical presentation and should be escalated immediately."
+  },
+  {
+    "label": "possible respiratory compromise",
+    "severity": "high",
+    "reason": "Low oxygen saturation is a major danger sign.",
+    "priority": "emergency",
+    "vitals": {
+      "oxygen_saturation": {
+        "max": 90
+      }
+    },
+    "note": "Critically low oxygen saturation requires emergency escalation."
+  },
+  {
+    "label": "possible sepsis or dehydration risk",
+    "severity": "high",
+    "reason": "High fever with vomiting and weakness can indicate dehydration or a serious infection.",
+    "priority": "urgent",
+    "keywords": ["fever", "vomiting", "weak"],
+    "note": "Persistent fever with vomiting and weakness should not be managed casually and needs same-day clinical review."
+  },
+  {
+    "label": "possible severe abdominal presentation",
+    "severity": "high",
+    "reason": "Severe abdominal pain with repeated vomiting may require urgent evaluation.",
+    "priority": "urgent",
+    "keywords": ["abdominal", "vomiting"],
+    "note": "Abdominal pain with vomiting raises concern for urgent intra-abdominal pathology."
+  },
+  {
+    "label": "possible infected wound",
+    "severity": "medium",
+    "reason": "A wound with pus, fever, or spreading redness may need urgent treatment.",
+    "priority": "urgent",
+    "keywords": ["wound", "pus"],
+    "note": "A wound with infection features should be assessed urgently."
+  }
+]
